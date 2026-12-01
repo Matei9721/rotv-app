@@ -1,0 +1,35 @@
+{
+  "channels": [
+    {
+      "id": "sample-live",
+      "name": "Sample Live",
+      "thumbnail": "thumbnails/live.png",
+      "playbackType": "native",
+      "browserUrl": "https://channels.example/live",
+      "sources": [{"name": "Live", "url": "https://streams.example/live.m3u8"}]
+    },
+    {
+      "id": "sample-web",
+      "name": "Sample Web",
+      "thumbnail": "thumbnails/web.png",
+      "playerFrameSelectors": ["iframe[data-player]"],
+      "allowedHosts": ["www.channels.example"],
+      "sources": [
+        {"name": "HD", "url": "https://channels.example/sample-hd"},
+        {"name": "SD", "url": "https://channels.example/sample"}
+      ]
+    },
+    {
+      "id": "sample-news",
+      "name": "Sample News",
+      "thumbnail": "thumbnails/news.png",
+      "sources": [{"name": "Web", "url": "https://channels.example/news"}]
+    },
+    {
+      "id": "sample-extra",
+      "name": "Sample Extra",
+      "thumbnail": "thumbnails/extra.png",
+      "sources": [{"name": "Web", "url": "https://channels.example/extra"}]
+    }
+  ]
+}

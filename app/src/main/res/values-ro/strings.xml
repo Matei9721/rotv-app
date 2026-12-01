@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings">Setări</string>
+    <string name="language">Limbă</string>
+    <string name="language_setting">%1$s · %2$s</string>
+    <string name="close">Închide</string>
+    <string name="cancel">Anulează</string>
+    <string name="menu_subtitle">Televiziune în direct din România</string>
+    <string name="menu_controls">"OK  Vizionează     Ține apăsat OK  Opțiuni canal"</string>
+    <string name="search_channels">Caută canale</string>
+    <string name="all_channels">Toate canalele</string>
+    <string name="search_results">Rezultatele căutării</string>
+    <string name="channel_count">%1$s  ·  %2$d</string>
+    <string name="favourites">★  Favorite</string>
+    <string name="favourites_empty">Ține apăsat OK pe un canal pentru a-l adăuga la favorite.</string>
+    <string name="no_channels">Nu am găsit niciun canal. Încearcă alt nume.</string>
+    <string name="favourite">★ Favorit</string>
+    <string name="watch_live">Vizionează în direct</string>
+    <plurals name="sources_available">
+        <item quantity="one">%d sursă disponibilă</item>
+        <item quantity="few">%d surse disponibile</item>
+        <item quantity="other">%d de surse disponibile</item>
+    </plurals>
+    <string name="channel_description">Vizionează %1$s. Ține apăsat OK pentru opțiunile canalului.</string>
+    <string name="favourite_channel_description">Vizionează %1$s, favorit. Ține apăsat OK pentru opțiunile canalului.</string>
+    <string name="add_favourite">Adaugă la favorite</string>
+    <string name="remove_favourite">Elimină din favorite</string>
+    <string name="watch_channel">Vizionează canalul</string>
+    <string name="choose_source">Alege sursa</string>
+    <string name="retry_stream">Reîncearcă redarea</string>
+    <string name="back_to_channels">Înapoi la canale</string>
+    <string name="open_browser">Deschide pagina în browser</string>
+    <string name="channel_sources">%1$s · Surse</string>
+    <string name="native_source">În direct (player nativ)</string>
+    <string name="catalogue_error_title">Lista de canale nu s-a putut încărca</string>
+    <string name="catalogue_error_message">Reinstalează RomanianOnlineTv.</string>
+    <string name="page_error">Pagina canalului nu s-a putut încărca. Încearcă din nou sau alege altă sursă.</string>
+    <string name="native_player_error">Redarea nu a putut porni (%1$d/%2$d). Încearcă din nou.</string>
+    <string name="stream_timeout">Redarea nu a pornit. Încearcă din nou sau alege altă sursă.</string>
+    <string name="player_error">Playerul nu a putut porni redarea. Încearcă din nou sau alege altă sursă.</string>
+    <string name="no_browser">Niciun browser disponibil. OK: reîncearcă</string>
+    <string name="loading_title">Se caută semnalul</string>
+    <string name="loading_controls">"Înapoi  Canale       Ține apăsat OK  Opțiuni"</string>
+    <string name="loading_error_title">De data asta nu avem semnal</string>
+    <string name="loading_error_controls">"OK  Reîncearcă       Ține apăsat OK  Opțiuni       Înapoi  Canale"</string>
+    <string name="loading_error_announcement">De data asta nu avem semnal. %1$s</string>
+    <string-array name="loading_helpers">
+        <item>Telecomanda merge. Am verificat.</item>
+        <item>Ai timp să aduci ceva de ronțăit.</item>
+        <item>Îți păstrăm locul cu cea mai bună vedere.</item>
+    </string-array>
+</resources>

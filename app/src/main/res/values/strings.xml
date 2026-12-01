@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">RomanianOnlineTv</string>
+    <string name="first_language_title" translatable="false">Alege limba / Choose language</string>
+    <string name="language_romanian" translatable="false">Română</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="language_setting">%1$s · %2$s</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="menu_subtitle">Live TV from Romania</string>
+    <string name="menu_controls">"OK  Watch     Hold OK  Channel options"</string>
+    <string name="search_channels">Search channels</string>
+    <string name="all_channels">All channels</string>
+    <string name="search_results">Search results</string>
+    <string name="channel_count">%1$s  ·  %2$d</string>
+    <string name="favourites">★  Favourites</string>
+    <string name="favourites_empty">Hold OK on a channel to add it to favourites.</string>
+    <string name="no_channels">No channels found. Try another name.</string>
+    <string name="favourite">★ Favourite</string>
+    <string name="watch_live">Watch live</string>
+    <plurals name="sources_available">
+        <item quantity="one">%d source available</item>
+        <item quantity="other">%d sources available</item>
+    </plurals>
+    <string name="channel_description">Watch %1$s. Hold OK for channel options.</string>
+    <string name="favourite_channel_description">Watch %1$s, favourite. Hold OK for channel options.</string>
+    <string name="add_favourite">Add to favourites</string>
+    <string name="remove_favourite">Remove from favourites</string>
+    <string name="watch_channel">Watch channel</string>
+    <string name="choose_source">Choose source</string>
+    <string name="retry_stream">Retry stream</string>
+    <string name="back_to_channels">Back to channels</string>
+    <string name="open_browser">Open page in browser</string>
+    <string name="channel_sources">%1$s · Sources</string>
+    <string name="native_source">Live stream (native player)</string>
+    <string name="catalogue_error_title">Channel list could not load</string>
+    <string name="catalogue_error_message">Please reinstall RomanianOnlineTv.</string>
+    <string name="page_error">The channel page could not load. Try again or choose another source.</string>
+    <string name="native_player_error">This stream could not start (%1$d/%2$d). Please try again.</string>
+    <string name="stream_timeout">The stream did not start. Try again or choose another source.</string>
+    <string name="player_error">The player could not start this stream. Try again or choose another source.</string>
+    <string name="no_browser">No browser available. OK: retry</string>
+    <string name="loading_title">Tuning in</string>
+    <string name="loading_controls">"Back  Channels       Hold OK  Options"</string>
+    <string name="loading_error_title">No signal this time</string>
+    <string name="loading_error_controls">"OK  Retry       Hold OK  Options       Back  Channels"</string>
+    <string name="loading_error_announcement">No signal this time. %1$s</string>
+    <string-array name="loading_helpers">
+        <item>The remote is fine. We checked.</item>
+        <item>Good time to find the snacks.</item>
+        <item>Saving you the seat with the good view.</item>
+    </string-array>
+</resources>
